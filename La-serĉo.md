@@ -4,9 +4,11 @@ Ni serĉas laŭ pluraj manieroj en la tekstaro. La predikatoj por serĉado estas
 
 `find(contains,...)` trovas frazojn, kiuj enhavas la serĉtekston. Se jes ili listiĝas en la listo de trovoj kun simileco 1.
 
-## Serĉo per isub
+## Serĉo per `isub`
 
 `find(isub,...)` elkalkulas per la predikato [`isub`](https://www.swi-prolog.org/pldoc/man?section=isub) de SWI-Prologo la similecon inter la serĉata kaj la kandidata frazo per longeco de komunaj sub-tekstoj.
+
+## Serĉo per n-gramoj
 
 `find(ngram,...)` dishakas kaj la serĉfrazon kaj la kandidatan frazon en samlongajn pecojn de `n` signoj (pro tio la nomo n-gramo). Konkrete ni uzas pecojn de po 4 signoj. Kaj nombras kiom da tiaj pecoj ambaŭ havas komune. El tio kalkuliĝas la simileco inter ambaŭ.
 
